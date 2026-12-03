@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="tr" data-active-lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maxivs Studio — Developer Hub &amp; Mobile Apps</title>
+  <meta name="description" content="Maxivs Studio official developer hub, published mobile applications (FinHabit, MaxiCV), privacy policies, and support.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="Maxivs Studio">
+        <span class="brand-mark" aria-hidden="true">MS</span>
+        <span class="brand-text">
+          <span class="brand-name">Maxivs Studio</span>
+          <span class="brand-tagline lang-tr">Gizlilik Odaklı Mobil &amp; Web Araçları</span>
+          <span class="brand-tagline lang-en">Privacy-First Mobile &amp; Web Utilities</span>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="lang-toggle"
+          id="langToggle"
+          aria-label="Dil Seçimi / Language Switch"
+          aria-pressed="false"
+        >
+          <span class="lang-pill" data-pill="tr">TR</span>
+          <span class="lang-pill" data-pill="en">EN</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">
+          <span class="lang-tr">Resmi Geliştirici Merkezi</span>
+          <span class="lang-en">Official Developer Hub</span>
+        </span>
+
+        <h1>
+          <span class="lang-tr">Günlük üretkenlik ve kişisel düzen için sade, güvenilir uygulamalar.</span>
+          <span class="lang-en">Clean, dependable software for everyday productivity and personal organization.</span>
+        </h1>
+
+        <p class="hero-lead lang-tr">
+          Maxivs Studio; kişisel finans takibi, alışkanlık yönetimi ve ATS uyumlu özgeçmiş oluşturma araçlarını şeffaf gizlilik standartları ve yüksek performansla geliştirir.
+        </p>
+        <p class="hero-lead lang-en">
+          Maxivs Studio builds personal finance, habit tracking, and ATS-ready resume tools guided by transparent privacy practices and clean user experience.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="apps-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title" id="apps-heading">
+              <span class="lang-tr">Uygulamalarımız</span>
+              <span class="lang-en">Our Applications</span>
+            </h2>
+            <p class="section-subtitle lang-tr">Google Play ve açık kaynak ekosistemindeki güncel ürünlerimiz.</p>
+            <p class="section-subtitle lang-en">Published mobile apps and open-source developer tools.</p>
+          </div>
+        </div>
+
+        <div class="apps-grid">
+          <!-- FinHabit Card -->
+          <article class="app-card">
+            <div class="app-card-top">
+              <div class="app-head">
+                <div class="app-identity">
+                  <div class="app-icon app-icon--finhabit" aria-hidden="true">FH</div>
+                  <div>
+                    <h3 class="app-title">FinHabit</h3>
+                    <code class="app-pkg">com.finhabit.app</code>
+                  </div>
+                </div>
+                <span class="badge badge--live">
+                  <span class="lang-tr">Google Play’de Yayında</span>
+                  <span class="lang-en">Live on Google Play</span>
+                </span>
+              </div>
+
+              <p class="app-desc lang-tr">
+                <strong>Finans, Görev ve Not Yönetimi:</strong> Gelir-gider takibi, günlük alışkanlıklar, yapılacaklar ve notları tek bir düzenli akışta birleştiren bulut senkronizasyonlu mobil uygulama.
+              </p>
+              <p class="app-desc lang-en">
+                <strong>Finance, Task &amp; Note Management:</strong> A unified mobile workspace combining personal expense tracking, daily habits, tasks, and notes with encrypted cloud sync.
+              </p>
+
+              <ul class="app-highlights lang-tr">
+                <li>Firebase Authentication &amp; Cloud Firestore ile güvenli senkronizasyon</li>
+                <li>İsteğe bağlı fotoğraf ekleri ve yerel bildirim hatırlatıcıları</li>
+                <li>Şeffaf reklam ve veri silme politikası</li>
+              </ul>
+              <ul class="app-highlights lang-en">
+                <li>Secure cloud sync via Firebase Authentication &amp; Cloud Firestore</li>
+                <li>Optional photo attachments and local reminder notifications</li>
+                <li>Transparent advertising and account deletion controls</li>
+              </ul>
+            </div>
+
+            <div class="app-actions">
+              <a
+                class="btn btn--primary"
+                href="https://play.google.com/store/apps/details?id=com.finhabit.app"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="lang-tr">Google Play’de Aç</span>
+                <span class="lang-en">Get on Google Play</span>
+              </a>
+              <a class="btn btn--secondary" href="./privacy/finhabit.html">
+                <span class="lang-tr">Gizlilik Politikası</span>
+                <span class="lang-en">Privacy Policy</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- MaxiCV Card -->
+          <article class="app-card">
+            <div class="app-card-top">
+              <div class="app-head">
+                <div class="app-identity">
+                  <div class="app-icon app-icon--maxicv" aria-hidden="true">CV</div>
+                  <div>
+                    <h3 class="app-title">MaxiCV</h3>
+                    <code class="app-pkg">com.maxivsstudio.maxicv</code>
+                  </div>
+                </div>
+                <span class="badge badge--soon">
+                  <span class="lang-tr">Google Play — Yakında</span>
+                  <span class="lang-en">Google Play — Coming Soon</span>
+                </span>
+              </div>
+
+              <p class="app-desc lang-tr">
+                <strong>ATS Uyumlu CV &amp; Özgeçmiş Oluşturucu:</strong> Özgeçmiş verilerinizi %100 cihazınızda yerel olarak saklayan, sunucuya veri yüklemeden profesyonel PDF ve JSON çıktısı üreten CV stüdyosu.
+              </p>
+              <p class="app-desc lang-en">
+                <strong>ATS-Friendly CV &amp; Resume Builder:</strong> A local-first resume studio that keeps 100% of your CV data strictly on your device and exports clean PDF and JSON backups on demand.
+              </p>
+
+              <ul class="app-highlights lang-tr">
+                <li>%100 cihaz içi (on-device) veri depolama; sunucuya CV yüklenmez</li>
+                <li>Tek dokunuşla PDF yazdırma, paylaşım ve JSON yedekleme</li>
+                <li>Pro sürümde reklamsız deneyim; açık kaynak web sürümü mevcut</li>
+              </ul>
+              <ul class="app-highlights lang-en">
+                <li>100% on-device local CV storage; resumes are never uploaded to servers</li>
+                <li>User-initiated PDF export, system share, and JSON backup</li>
+                <li>Ad-free MaxiCV Pro tier &amp; open-source web edition available</li>
+              </ul>
+            </div>
+
+            <div class="app-actions">
+              <a
+                class="btn btn--primary"
+                href="https://github.com/mverdil-ux/cv-public"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="lang-tr">Açık Kaynak Web Reposu</span>
+                <span class="lang-en">Open-Source Web Repo</span>
+              </a>
+              <a class="btn btn--secondary" href="./privacy/maxicv.html">
+                <span class="lang-tr">Gizlilik Politikası</span>
+                <span class="lang-en">Privacy Policy</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="principles-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title" id="principles-heading">
+              <span class="lang-tr">Stüdyo İlkelerimiz</span>
+              <span class="lang-en">Studio Principles</span>
+            </h2>
+            <p class="section-subtitle lang-tr">Her üründe benimsediğimiz mühendislik ve gizlilik yaklaşımı.</p>
+            <p class="section-subtitle lang-en">Core engineering and privacy standards across every release.</p>
+          </div>
+        </div>
+
+        <div class="principles-grid">
+          <div class="principle-card">
+            <h3>
+              <span class="lang-tr">Önce Gizlilik</span>
+              <span class="lang-en">Privacy-First</span>
+            </h3>
+            <p class="lang-tr">
+              Yalnızca temel işlevsellik için gereken verileri işleriz; kişisel belgeleriniz üçüncü taraflara satılmaz ve gereksiz izinler istenmez.
+            </p>
+            <p class="lang-en">
+              We process only what is strictly required for core functionality. Your personal records are never sold, and unnecessary permissions are never requested.
+            </p>
+          </div>
+
+          <div class="principle-card">
+            <h3>
+              <span class="lang-tr">Çevrimdışı Çalışabilirlik</span>
+              <span class="lang-en">Offline-Capable</span>
+            </h3>
+            <p class="lang-tr">
+              İnternet bağlantısı olmadığında bile hızlı ve kesintisiz çalışacak yerel öncelikli mimariye odaklanırız.
+            </p>
+            <p class="lang-en">
+              Our apps prioritize responsive local-first architecture so essential workflows remain fast and reliable even without a network connection.
+            </p>
+          </div>
+
+          <div class="principle-card">
+            <h3>
+              <span class="lang-tr">Sade Kullanıcı Deneyimi</span>
+              <span class="lang-en">Clean UX</span>
+            </h3>
+            <p class="lang-tr">
+              Karmaşıklıktan uzak, okunabilir tipografi ve net akışlarla odaklanmanızı koruyan arayüzler tasarlarız.
+            </p>
+            <p class="lang-en">
+              Thoughtful typography, low visual noise, and intuitive workflows designed to keep you focused on your goals.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-banner">
+          <div>
+            <h2 id="contact-heading">
+              <span class="lang-tr">Geliştirici Desteği ve Gizlilik Talepleri</span>
+              <span class="lang-en">Developer Support &amp; Privacy Inquiries</span>
+            </h2>
+            <p class="lang-tr">
+              Hata bildirimleri, özellik önerileri veya veri silme talepleriniz için doğrudan geliştirici ekibimize ulaşabilirsiniz.
+            </p>
+            <p class="lang-en">
+              Reach out directly for support, bug reports, feature feedback, or account and data deletion requests.
+            </p>
+          </div>
+          <a class="btn btn--primary" href="mailto:mverdil@gmail.com">
+            mverdil@gmail.com
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <span>&copy; 2026 Maxivs Studio.</span>
+        <span class="lang-tr">Tüm hakları saklıdır.</span>
+        <span class="lang-en">All rights reserved.</span>
+      </div>
+      <nav class="footer-links" aria-label="Legal and developer links">
+        <a href="./privacy/finhabit.html">FinHabit Privacy</a>
+        <a href="./privacy/maxicv.html">MaxiCV Privacy</a>
+        <a href="./app-ads.txt">app-ads.txt</a>
+        <a href="mailto:mverdil@gmail.com">mverdil@gmail.com</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var STORAGE_KEY = "maxivs_lang";
+      var root = document.documentElement;
+      var toggle = document.getElementById("langToggle");
+
+      function applyLang(lang) {
+        var normalized = lang === "en" ? "en" : "tr";
+        root.setAttribute("lang", normalized);
+        root.setAttribute("data-active-lang", normalized);
+        if (toggle) {
+          toggle.setAttribute("aria-pressed", normalized === "en" ? "true" : "false");
+        }
+        try {
+          localStorage.setItem(STORAGE_KEY, normalized);
+        } catch (e) {}
+      }
+
+      var params = new URLSearchParams(window.location.search);
+      var queryLang = params.get("lang");
+      var saved = null;
+      try {
+        saved = localStorage.getItem(STORAGE_KEY);
+      } catch (e) {}
+
+      applyLang(queryLang || saved || "tr");
+
+      if (toggle) {
+        toggle.addEventListener("click", function () {
+          var current = root.getAttribute("data-active-lang");
+          applyLang(current === "tr" ? "en" : "tr");
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
