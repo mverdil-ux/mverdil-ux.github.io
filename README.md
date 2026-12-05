@@ -4,7 +4,7 @@ Official static developer hub, per-app bilingual (`TR` / `EN`) privacy policies,
 
 ## Contents
 
-- `index.html` — Maxivs Studio bilingual (`TR` default / `EN` toggle) developer hub showcasing **FinHabit** (`com.finhabit.app`) and **MaxiCV** (`com.maxivsstudio.maxicv`).
+- `index.html` — Maxivs Studio bilingual (`TR` default / `EN` toggle) developer hub showcasing **FinHabit** (`com.finhabit.app`) and **MaxiCV** (`com.maxicv.app`).
 - `privacy/finhabit.html` — Bilingual Google Play–compliant privacy policy for **FinHabit**.
 - `privacy/maxicv.html` — Bilingual Google Play & Apple App Store–compliant privacy policy for **MaxiCV**.
 - `app-ads.txt` — Authorized seller declaration for Google AdMob publisher `pub-7935293709630103`.
@@ -42,7 +42,7 @@ git push -u origin main
 ### Per-App Privacy Policy URLs (Play Console → App content → Privacy policy)
 - **FinHabit (`com.finhabit.app`):**
   `https://mverdil-ux.github.io/privacy/finhabit.html`
-- **MaxiCV (`com.maxivsstudio.maxicv`):**
+- **MaxiCV (`com.maxicv.app`):**
   `https://mverdil-ux.github.io/privacy/maxicv.html`
 
 > Tip: Append `?lang=en` (for example `.../privacy/maxicv.html?lang=en`) if you want a reviewer link to open directly in English, or leave the base URL for the default Turkish view with the `TR | EN` switcher.
